@@ -33,7 +33,7 @@ x install lazyworktree
 ## 发布
 
 - **最新版本**: `v1.52.0` (2026-10-28)
-- **最近提交**: 2026-11-23
+- **最近提交**: 2026-11-30
 - **Release 含资产**: 12 个
 
 ## 流行度
@@ -42,18 +42,18 @@ x install lazyworktree
 
 ## 累计统计
 
-- **发布数**: 71 · **已合并 PR**: 89 · **开放 PR**: 1 · **已关闭 issue**: 16 · **开放 issue**: 3 · **提交数**: 1096
+- **发布数**: 71 · **已合并 PR**: 90 · **开放 PR**: 1 · **已关闭 issue**: 16 · **开放 issue**: 3 · **提交数**: 1097
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 3 | 0 | 0 | 0 | 2 |
-| last60d | 2026-10-01 | 2 | 11 | 1 | 0 | 2 | 41 |
-| 90d | 2026-09-01 | 4 | 19 | 1 | 1 | 3 | 50 |
-| last180d | 2026-06-03 | 8 | 47 | 1 | 4 | 3 | 116 |
-| 360d | 2025-12-05 | 71 | 89 | 1 | 16 | 3 | 1079 |
-| last720d | 2024-12-10 | 71 | 89 | 1 | 16 | 3 | 1096 |
+| 30d | 2026-11-01 | 0 | 4 | 0 | 0 | 0 | 3 |
+| last60d | 2026-10-02 | 2 | 12 | 1 | 0 | 2 | 42 |
+| 90d | 2026-09-02 | 4 | 20 | 1 | 1 | 3 | 51 |
+| last180d | 2026-06-04 | 8 | 46 | 1 | 3 | 3 | 117 |
+| 360d | 2025-12-06 | 71 | 90 | 1 | 16 | 3 | 1080 |
+| last720d | 2024-12-11 | 71 | 90 | 1 | 16 | 3 | 1097 |
 
 ## Release 资产
 
@@ -72,15 +72,6 @@ x install lazyworktree
 | [lazyworktree_Windows_arm64.zip](https://github.com/chmouel/lazyworktree/releases/download/v1.52.0/lazyworktree_Windows_arm64.zip) | 5.0 MiB | `native/win/arm64` |
 | [lazyworktree_Windows_x86_64.zip](https://github.com/chmouel/lazyworktree/releases/download/v1.52.0/lazyworktree_Windows_x86_64.zip) | 5.5 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/lazyworktree) 上共有 **5** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**1** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Nix unstable | `1.52.0` | ✅ latest |
-| openSUSE Tumbleweed | `1.52.0` | ✅ latest |
-
 ## 改进这些数据
 
 lazyworktree 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `lazyworktree` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -90,4 +81,4 @@ lazyworktree 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T07:57:29Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T15:55:44Z._
