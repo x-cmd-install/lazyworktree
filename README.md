@@ -38,7 +38,7 @@ Total: **92,942** lines of code across **327** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 317 · **Forks**: 13 · **Open issues**: 19 · **Contributors**: 9
+- **Stars**: 318 · **Forks**: 13 · **Open issues**: 19 · **Contributors**: 9
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **92,942** lines of code across **327** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 3 | 0 | 0 | 0 | 3 |
-| last60d | 2026-10-03 | 2 | 12 | 1 | 0 | 2 | 42 |
-| 90d | 2026-09-03 | 4 | 19 | 1 | 1 | 3 | 51 |
-| last180d | 2026-06-05 | 7 | 46 | 1 | 3 | 3 | 117 |
-| 360d | 2025-12-07 | 71 | 90 | 1 | 16 | 3 | 1080 |
-| last720d | 2024-12-12 | 71 | 90 | 1 | 16 | 3 | 1097 |
+| 30d | 2026-11-04 | 0 | 3 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-05 | 2 | 12 | 1 | 0 | 2 | 0 |
+| 90d | 2026-09-05 | 4 | 18 | 1 | 1 | 2 | 0 |
+| last180d | 2026-06-07 | 7 | 46 | 1 | 3 | 3 | 0 |
+| 360d | 2025-12-09 | 71 | 90 | 1 | 16 | 3 | 0 |
+| last720d | 2024-12-14 | 71 | 90 | 1 | 16 | 3 | 1097 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for lazyworktree lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:56:48Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:03:29Z._
