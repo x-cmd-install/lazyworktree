@@ -15,7 +15,7 @@
   binname: lazyworktree
   visiblename: devel/lazyworktree
   version: 1.52.0
-  origversion: null
+  origversion: 1.52.0_1
   status: newest
   summary: Terminal UI for managing Git worktrees
   maintainers:
@@ -28,6 +28,18 @@
   version: 1.46.0
   origversion: null
   status: outdated
+  summary: BubbleTea-based Terminal User Interface for efficient Git worktree management
+  maintainers:
+    - chmouel@chmouel.com
+    - vincent@sbr.pm
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: lazyworktree
+  visiblename: lazyworktree
+  version: 1.52.0
+  origversion: null
+  status: newest
   summary: BubbleTea-based Terminal User Interface for efficient Git worktree management
   maintainers:
     - chmouel@chmouel.com
