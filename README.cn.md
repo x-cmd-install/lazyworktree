@@ -14,11 +14,11 @@ x install lazyworktree
 
 ## 代码洞察
 
-合计: **92,942** 行代码（覆盖前 5 种语言、共 **327** 个文件）。
+合计: **94,887** 行代码（覆盖前 5 种语言、共 **333** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 90,395 | 4,604 | 12,139 | 316 |
+| Go | 92,339 | 4,671 | 12,412 | 322 |
 | Css | 850 | 30 | 170 | 2 |
 | Html | 577 | 0 | 9 | 2 |
 | Sh | 370 | 40 | 91 | 5 |
@@ -32,8 +32,8 @@ x install lazyworktree
 
 ## 发布
 
-- **最新版本**: `v1.52.0` (2026-10-28)
-- **最近提交**: 2026-12-07
+- **最新版本**: `v1.53.0` (2026-12-11)
+- **最近提交**: 2026-12-11
 - **Release 含资产**: 12 个
 
 ## 流行度
@@ -42,35 +42,35 @@ x install lazyworktree
 
 ## 累计统计
 
-- **发布数**: 71 · **已合并 PR**: 91 · **开放 PR**: 1 · **已关闭 issue**: 16 · **开放 issue**: 3 · **提交数**: 1098
+- **发布数**: 72 · **已合并 PR**: 91 · **开放 PR**: 1 · **已关闭 issue**: 16 · **开放 issue**: 3 · **提交数**: 1101
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 4 | 0 | 0 | 0 | 4 |
-| last60d | 2026-10-11 | 2 | 13 | 1 | 0 | 2 | 32 |
-| 90d | 2026-09-11 | 4 | 17 | 1 | 1 | 2 | 51 |
-| last180d | 2026-06-13 | 7 | 46 | 1 | 3 | 3 | 114 |
-| 360d | 2025-12-15 | 71 | 91 | 1 | 16 | 3 | 1081 |
-| last720d | 2024-12-20 | 71 | 91 | 1 | 16 | 3 | 1098 |
+| 30d | 2026-11-11 | 1 | 4 | 0 | 0 | 0 | 7 |
+| last60d | 2026-10-12 | 3 | 12 | 1 | 0 | 2 | 35 |
+| 90d | 2026-09-12 | 5 | 17 | 1 | 1 | 2 | 54 |
+| last180d | 2026-06-14 | 8 | 46 | 1 | 3 | 3 | 117 |
+| 360d | 2025-12-16 | 72 | 91 | 1 | 16 | 3 | 1084 |
+| last720d | 2024-12-21 | 72 | 91 | 1 | 16 | 3 | 1101 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/chmouel/lazyworktree/releases/download/v1.52.0/checksums.txt) | 1.0 KiB | `other` |
-| [lazyworktree-1.52.0-1.aarch64.rpm](https://github.com/chmouel/lazyworktree/releases/download/v1.52.0/lazyworktree-1.52.0-1.aarch64.rpm) | 5.0 MiB | `runtime/rpm/aarch64` |
-| [lazyworktree-1.52.0-1.x86_64.rpm](https://github.com/chmouel/lazyworktree/releases/download/v1.52.0/lazyworktree-1.52.0-1.x86_64.rpm) | 5.5 MiB | `runtime/rpm/x86_64` |
-| [lazyworktree_1.52.0_aarch64.apk](https://github.com/chmouel/lazyworktree/releases/download/v1.52.0/lazyworktree_1.52.0_aarch64.apk) | 5.1 MiB | `other` |
-| [lazyworktree_1.52.0_amd64.deb](https://github.com/chmouel/lazyworktree/releases/download/v1.52.0/lazyworktree_1.52.0_amd64.deb) | 5.4 MiB | `runtime/deb/amd64` |
-| [lazyworktree_1.52.0_arm64.deb](https://github.com/chmouel/lazyworktree/releases/download/v1.52.0/lazyworktree_1.52.0_arm64.deb) | 4.9 MiB | `runtime/deb/arm64` |
-| [lazyworktree_1.52.0_x86_64.apk](https://github.com/chmouel/lazyworktree/releases/download/v1.52.0/lazyworktree_1.52.0_x86_64.apk) | 5.6 MiB | `other` |
-| [lazyworktree_Darwin_all.tar.gz](https://github.com/chmouel/lazyworktree/releases/download/v1.52.0/lazyworktree_Darwin_all.tar.gz) | 10.5 MiB | `native/darwin/x64` |
-| [lazyworktree_Linux_arm64.tar.gz](https://github.com/chmouel/lazyworktree/releases/download/v1.52.0/lazyworktree_Linux_arm64.tar.gz) | 4.9 MiB | `native/linux/arm64` |
-| [lazyworktree_Linux_x86_64.tar.gz](https://github.com/chmouel/lazyworktree/releases/download/v1.52.0/lazyworktree_Linux_x86_64.tar.gz) | 5.4 MiB | `native/linux/x64` |
-| [lazyworktree_Windows_arm64.zip](https://github.com/chmouel/lazyworktree/releases/download/v1.52.0/lazyworktree_Windows_arm64.zip) | 5.0 MiB | `native/win/arm64` |
-| [lazyworktree_Windows_x86_64.zip](https://github.com/chmouel/lazyworktree/releases/download/v1.52.0/lazyworktree_Windows_x86_64.zip) | 5.5 MiB | `native/win/x64` |
+| [checksums.txt](https://github.com/chmouel/lazyworktree/releases/download/v1.53.0/checksums.txt) | 1.0 KiB | `other` |
+| [lazyworktree-1.53.0-1.aarch64.rpm](https://github.com/chmouel/lazyworktree/releases/download/v1.53.0/lazyworktree-1.53.0-1.aarch64.rpm) | 5.1 MiB | `runtime/rpm/aarch64` |
+| [lazyworktree-1.53.0-1.x86_64.rpm](https://github.com/chmouel/lazyworktree/releases/download/v1.53.0/lazyworktree-1.53.0-1.x86_64.rpm) | 5.7 MiB | `runtime/rpm/x86_64` |
+| [lazyworktree_1.53.0_aarch64.apk](https://github.com/chmouel/lazyworktree/releases/download/v1.53.0/lazyworktree_1.53.0_aarch64.apk) | 5.2 MiB | `other` |
+| [lazyworktree_1.53.0_amd64.deb](https://github.com/chmouel/lazyworktree/releases/download/v1.53.0/lazyworktree_1.53.0_amd64.deb) | 5.5 MiB | `runtime/deb/amd64` |
+| [lazyworktree_1.53.0_arm64.deb](https://github.com/chmouel/lazyworktree/releases/download/v1.53.0/lazyworktree_1.53.0_arm64.deb) | 5.0 MiB | `runtime/deb/arm64` |
+| [lazyworktree_1.53.0_x86_64.apk](https://github.com/chmouel/lazyworktree/releases/download/v1.53.0/lazyworktree_1.53.0_x86_64.apk) | 5.7 MiB | `other` |
+| [lazyworktree_Darwin_all.tar.gz](https://github.com/chmouel/lazyworktree/releases/download/v1.53.0/lazyworktree_Darwin_all.tar.gz) | 10.8 MiB | `native/darwin/x64` |
+| [lazyworktree_Linux_arm64.tar.gz](https://github.com/chmouel/lazyworktree/releases/download/v1.53.0/lazyworktree_Linux_arm64.tar.gz) | 5.0 MiB | `native/linux/arm64` |
+| [lazyworktree_Linux_x86_64.tar.gz](https://github.com/chmouel/lazyworktree/releases/download/v1.53.0/lazyworktree_Linux_x86_64.tar.gz) | 5.5 MiB | `native/linux/x64` |
+| [lazyworktree_Windows_arm64.zip](https://github.com/chmouel/lazyworktree/releases/download/v1.53.0/lazyworktree_Windows_arm64.zip) | 5.1 MiB | `native/win/arm64` |
+| [lazyworktree_Windows_x86_64.zip](https://github.com/chmouel/lazyworktree/releases/download/v1.53.0/lazyworktree_Windows_x86_64.zip) | 5.7 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -81,4 +81,4 @@ lazyworktree 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T15:14:30Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T14:51:47Z._
