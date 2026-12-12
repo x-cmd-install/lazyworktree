@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1075,
       "digest": "sha256:fd77b348ede26df6282bd08bca4909375972a3755ea6d72e7a33fe4e3b815e78",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-11T09:29:37Z",
       "updated_at": "2026-12-11T09:29:38Z",
       "browser_download_url": "https://github.com/chmouel/lazyworktree/releases/download/v1.53.0/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 5376927,
       "digest": "sha256:0e773d9459e5b829183324f70ba752ef2ac24555b1c88fb0951bfbda85559125",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-11T09:29:36Z",
       "updated_at": "2026-12-11T09:29:37Z",
       "browser_download_url": "https://github.com/chmouel/lazyworktree/releases/download/v1.53.0/lazyworktree-1.53.0-1.aarch64.rpm"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 5944250,
       "digest": "sha256:a0568ec47236234973ec8f04404e1825d4be7aa9e7a5be70a7bbfba5d59b3031",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-11T09:29:36Z",
       "updated_at": "2026-12-11T09:29:37Z",
       "browser_download_url": "https://github.com/chmouel/lazyworktree/releases/download/v1.53.0/lazyworktree-1.53.0-1.x86_64.rpm"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 5422371,
       "digest": "sha256:a51cd4242dc5f4d0dc32286cbfaae2777a6a5ef906e064cf10e3fac4ac9053b9",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-11T09:29:35Z",
       "updated_at": "2026-12-11T09:29:35Z",
       "browser_download_url": "https://github.com/chmouel/lazyworktree/releases/download/v1.53.0/lazyworktree_1.53.0_aarch64.apk"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 5788878,
       "digest": "sha256:3adb8fa4808eeb28708fa4dab56769009feb2d2b3087afbeeb7f27d762c338ae",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-11T09:29:37Z",
       "updated_at": "2026-12-11T09:29:37Z",
       "browser_download_url": "https://github.com/chmouel/lazyworktree/releases/download/v1.53.0/lazyworktree_1.53.0_amd64.deb"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 5243362,
       "digest": "sha256:a7d0a808acad5b5f090520a452f04213b0e29882f0402a2638c4d3740bfbf292",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-11T09:29:36Z",
       "updated_at": "2026-12-11T09:29:37Z",
       "browser_download_url": "https://github.com/chmouel/lazyworktree/releases/download/v1.53.0/lazyworktree_1.53.0_arm64.deb"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 6026852,
       "digest": "sha256:1f0607112231aa16ab41a9718c276e6fd625c39b689bc1f3083532bbc5dbdf26",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-11T09:29:35Z",
       "updated_at": "2026-12-11T09:29:36Z",
       "browser_download_url": "https://github.com/chmouel/lazyworktree/releases/download/v1.53.0/lazyworktree_1.53.0_x86_64.apk"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 11280670,
       "digest": "sha256:22186c7575139ca41921611444d0a3c1fb3e4635893ed0a580e55593e06fa722",
-      "download_count": 18,
+      "download_count": 41,
       "created_at": "2026-12-11T09:29:35Z",
       "updated_at": "2026-12-11T09:29:36Z",
       "browser_download_url": "https://github.com/chmouel/lazyworktree/releases/download/v1.53.0/lazyworktree_Darwin_all.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 5248874,
       "digest": "sha256:6cb4a09d3b64a1fe00c5e09347845858fe14c7e45d54851e538c73720573ac9c",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-11T09:29:33Z",
       "updated_at": "2026-12-11T09:29:34Z",
       "browser_download_url": "https://github.com/chmouel/lazyworktree/releases/download/v1.53.0/lazyworktree_Linux_arm64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 5792810,
       "digest": "sha256:4622d0c734c1e1bf66b484e088dfdc4ffd86d92fdd3e9979e4f66cf3da208aed",
-      "download_count": 6,
+      "download_count": 28,
       "created_at": "2026-12-11T09:29:33Z",
       "updated_at": "2026-12-11T09:29:34Z",
       "browser_download_url": "https://github.com/chmouel/lazyworktree/releases/download/v1.53.0/lazyworktree_Linux_x86_64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 5338901,
       "digest": "sha256:24627b379015e2447bc63ecc2be022064ad5b8592544f19707fafb054d425bbf",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-11T09:29:33Z",
       "updated_at": "2026-12-11T09:29:36Z",
       "browser_download_url": "https://github.com/chmouel/lazyworktree/releases/download/v1.53.0/lazyworktree_Windows_arm64.zip"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 5969539,
       "digest": "sha256:2383a0a4a2b5c03934f0264982898ff5478a5156ca24e2382b059f917c5f0fb4",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-11T09:29:33Z",
       "updated_at": "2026-12-11T09:29:34Z",
       "browser_download_url": "https://github.com/chmouel/lazyworktree/releases/download/v1.53.0/lazyworktree_Windows_x86_64.zip"
