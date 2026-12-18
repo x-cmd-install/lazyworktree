@@ -48,12 +48,12 @@ Total: **95,328** lines of code across **334** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 2 | 3 | 0 | 0 | 0 | 9 |
-| last60d | 2026-10-18 | 4 | 12 | 1 | 0 | 2 | 36 |
-| 90d | 2026-09-18 | 5 | 15 | 1 | 1 | 2 | 53 |
-| last180d | 2026-06-20 | 9 | 45 | 1 | 3 | 3 | 113 |
-| 360d | 2025-12-22 | 73 | 91 | 1 | 16 | 3 | 1087 |
-| last720d | 2024-12-27 | 73 | 91 | 1 | 16 | 3 | 1104 |
+| 30d | 2026-11-18 | 2 | 3 | 0 | 0 | 0 | 9 |
+| last60d | 2026-10-19 | 4 | 12 | 1 | 0 | 2 | 36 |
+| 90d | 2026-09-19 | 5 | 15 | 1 | 0 | 2 | 53 |
+| last180d | 2026-06-21 | 9 | 45 | 1 | 3 | 3 | 113 |
+| 360d | 2025-12-23 | 73 | 91 | 1 | 16 | 3 | 1087 |
+| last720d | 2024-12-28 | 73 | 91 | 1 | 16 | 3 | 1104 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for lazyworktree lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:21:05Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:01:00Z._
