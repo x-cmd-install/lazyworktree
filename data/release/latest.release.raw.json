@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 5947412,
       "digest": "sha256:a7b3877b34187834a2d5a46795f9077dc74a3fb52826c4fa7f8c4a53ae89faea",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-17T06:38:04Z",
       "updated_at": "2026-12-17T06:38:05Z",
       "browser_download_url": "https://github.com/chmouel/lazyworktree/releases/download/v1.54.0/lazyworktree-1.54.0-1.x86_64.rpm"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 11293664,
       "digest": "sha256:5bae9b496fa0342a336c1eb7ae129c5b1f9d5e3a3df3894f45052302ddb0c67e",
-      "download_count": 72,
+      "download_count": 81,
       "created_at": "2026-12-17T06:38:04Z",
       "updated_at": "2026-12-17T06:38:05Z",
       "browser_download_url": "https://github.com/chmouel/lazyworktree/releases/download/v1.54.0/lazyworktree_Darwin_all.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 5252783,
       "digest": "sha256:875c3e62998bddb25f0d42e36919bc1d888f2f915f5cc91dd74907539e22e52a",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-17T06:38:03Z",
       "updated_at": "2026-12-17T06:38:04Z",
       "browser_download_url": "https://github.com/chmouel/lazyworktree/releases/download/v1.54.0/lazyworktree_Linux_arm64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 5796701,
       "digest": "sha256:8f0068135bfc8152ba80724432245be93fcdfdc314a01b7888072feeab6ae304",
-      "download_count": 52,
+      "download_count": 56,
       "created_at": "2026-12-17T06:38:03Z",
       "updated_at": "2026-12-17T06:38:04Z",
       "browser_download_url": "https://github.com/chmouel/lazyworktree/releases/download/v1.54.0/lazyworktree_Linux_x86_64.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 5974001,
       "digest": "sha256:330a4d3b71e438922d589a7ec72390f0b33d85937967f80ba4c501fd9b2bb655",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-17T06:38:03Z",
       "updated_at": "2026-12-17T06:38:04Z",
       "browser_download_url": "https://github.com/chmouel/lazyworktree/releases/download/v1.54.0/lazyworktree_Windows_x86_64.zip"
