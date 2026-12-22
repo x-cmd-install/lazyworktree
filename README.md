@@ -33,7 +33,7 @@ Total: **95,328** lines of code across **334** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.54.0` (2026-12-17)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-21
 - **Assets in release**: 12
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **95,328** lines of code across **334** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 73 · **Merged PRs**: 91 · **Open PRs**: 2 · **Closed issues**: 16 · **Open issues**: 3 · **Commits**: 1104
+- **Releases**: 73 · **Merged PRs**: 92 · **Open PRs**: 2 · **Closed issues**: 16 · **Open issues**: 3 · **Commits**: 1105
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 2 | 3 | 1 | 0 | 0 | 8 |
-| last60d | 2026-10-22 | 4 | 8 | 2 | 0 | 1 | 22 |
-| 90d | 2026-09-22 | 4 | 13 | 2 | 0 | 2 | 49 |
-| last180d | 2026-06-24 | 8 | 41 | 2 | 3 | 3 | 94 |
-| 360d | 2025-12-26 | 73 | 91 | 2 | 16 | 3 | 897 |
-| last720d | 2024-12-31 | 73 | 91 | 2 | 16 | 3 | 1104 |
+| 30d | 2026-11-22 | 2 | 4 | 1 | 0 | 0 | 9 |
+| last60d | 2026-10-23 | 3 | 9 | 2 | 0 | 1 | 23 |
+| 90d | 2026-09-23 | 4 | 14 | 2 | 0 | 2 | 50 |
+| last180d | 2026-06-25 | 8 | 41 | 2 | 3 | 3 | 95 |
+| 360d | 2025-12-27 | 73 | 92 | 2 | 16 | 3 | 898 |
+| last720d | 2025-01-01 | 73 | 92 | 2 | 16 | 3 | 1105 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for lazyworktree lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:15:01Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:31:52Z._
