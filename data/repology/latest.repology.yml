@@ -2,8 +2,8 @@
   srcname: lazyworktree-bin
   binname: lazyworktree-bin
   visiblename: lazyworktree-bin
-  version: 1.52.0
-  origversion: 1.52.0-1
+  version: 1.54.0
+  origversion: 1.54.0-1
   status: newest
   summary: lazyworktree - A TUI tool to manage git worktrees
   maintainers:
@@ -14,8 +14,8 @@
   srcname: devel/lazyworktree
   binname: lazyworktree
   visiblename: devel/lazyworktree
-  version: 1.52.0
-  origversion: 1.52.0_1
+  version: 1.54.0
+  origversion: null
   status: newest
   summary: Terminal UI for managing Git worktrees
   maintainers:
@@ -39,7 +39,7 @@
   visiblename: lazyworktree
   version: 1.52.0
   origversion: null
-  status: newest
+  status: outdated
   summary: BubbleTea-based Terminal User Interface for efficient Git worktree management
   maintainers:
     - chmouel@chmouel.com
@@ -51,7 +51,7 @@
   visiblename: lazyworktree
   version: 1.52.0
   origversion: null
-  status: newest
+  status: outdated
   summary: BubbleTea-based Terminal User Interface for efficient Git worktree management
   maintainers:
     - chmouel@chmouel.com
@@ -69,11 +69,23 @@
     - lazyworktree-fish-completion
     - lazyworktree-zsh-completion
   visiblename: lazyworktree
-  version: 1.52.0
-  origversion: 1.52.0-1.1
+  version: 1.54.0
+  origversion: 1.54.0-1.1
   status: newest
   summary: Easy Git worktree management for the terminal
   licenses:
     - Apache-2.0
   categories:
     - Unspecified
+- repo: vaur
+  srcname: lazyworktree-bin
+  binname: lazyworktree-bin
+  visiblename: lazyworktree-bin
+  version: 1.54.0
+  origversion: 1.54.0-1
+  status: newest
+  summary: lazyworktree - A TUI tool to manage git worktrees
+  maintainers:
+    - chmouel@aur
+  licenses:
+    - Apache 2.0
