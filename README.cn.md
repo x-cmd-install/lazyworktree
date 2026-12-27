@@ -14,15 +14,15 @@ x install lazyworktree
 
 ## 代码洞察
 
-合计: **95,328** 行代码（覆盖前 5 种语言、共 **334** 个文件）。
+合计: **95,670** 行代码（覆盖前 5 种语言、共 **337** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 92,780 | 4,705 | 12,481 | 323 |
+| Go | 93,121 | 4,709 | 12,504 | 326 |
 | Css | 850 | 30 | 170 | 2 |
 | Html | 577 | 0 | 9 | 2 |
 | Sh | 370 | 40 | 91 | 5 |
-| Yaml | 249 | 457 | 55 | 2 |
+| Yaml | 250 | 457 | 55 | 2 |
 
 ## 源代码
 
@@ -33,7 +33,7 @@ x install lazyworktree
 ## 发布
 
 - **最新版本**: `v1.54.0` (2026-12-17)
-- **最近提交**: 2026-12-21
+- **最近提交**: 2026-12-27
 - **Release 含资产**: 12 个
 
 ## 流行度
@@ -42,18 +42,18 @@ x install lazyworktree
 
 ## 累计统计
 
-- **发布数**: 73 · **已合并 PR**: 92 · **开放 PR**: 2 · **已关闭 issue**: 16 · **开放 issue**: 3 · **提交数**: 1105
+- **发布数**: 73 · **已合并 PR**: 92 · **开放 PR**: 2 · **已关闭 issue**: 16 · **开放 issue**: 3 · **提交数**: 1106
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 2 | 3 | 1 | 0 | 0 | 9 |
-| last60d | 2026-10-27 | 3 | 8 | 2 | 0 | 1 | 23 |
-| 90d | 2026-09-27 | 4 | 14 | 2 | 0 | 2 | 50 |
-| last180d | 2026-06-29 | 8 | 40 | 2 | 3 | 3 | 95 |
-| 360d | 2025-12-31 | 73 | 91 | 2 | 16 | 3 | 898 |
-| last720d | 2025-01-05 | 73 | 92 | 2 | 16 | 3 | 1105 |
+| 30d | 2026-11-27 | 2 | 3 | 1 | 0 | 0 | 9 |
+| last60d | 2026-10-28 | 3 | 6 | 1 | 0 | 0 | 12 |
+| 90d | 2026-09-28 | 4 | 14 | 2 | 0 | 2 | 51 |
+| last180d | 2026-06-30 | 8 | 40 | 2 | 3 | 3 | 90 |
+| 360d | 2026-01-01 | 67 | 91 | 2 | 16 | 3 | 719 |
+| last720d | 2025-01-06 | 73 | 92 | 2 | 16 | 3 | 1106 |
 
 ## Release 资产
 
@@ -72,15 +72,6 @@ x install lazyworktree
 | [lazyworktree_Windows_arm64.zip](https://github.com/chmouel/lazyworktree/releases/download/v1.54.0/lazyworktree_Windows_arm64.zip) | 5.1 MiB | `native/win/arm64` |
 | [lazyworktree_Windows_x86_64.zip](https://github.com/chmouel/lazyworktree/releases/download/v1.54.0/lazyworktree_Windows_x86_64.zip) | 5.7 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/lazyworktree) 上共有 **7** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**3** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Nix unstable | `1.52.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.54.0` | ✅ latest |
-
 ## 改进这些数据
 
 lazyworktree 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `lazyworktree` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -90,4 +81,4 @@ lazyworktree 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261226.yml` · 2026-12-26T05:37:57Z._
+_数据快照: `data/card/261227.yml` · 2026-12-27T05:28:50Z._
