@@ -48,12 +48,12 @@ Total: **95,670** lines of code across **337** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 2 | 3 | 1 | 0 | 0 | 9 |
-| last60d | 2026-10-28 | 3 | 6 | 1 | 0 | 0 | 12 |
-| 90d | 2026-09-28 | 4 | 14 | 2 | 0 | 2 | 51 |
-| last180d | 2026-06-30 | 8 | 40 | 2 | 3 | 3 | 90 |
-| 360d | 2026-01-01 | 67 | 91 | 2 | 16 | 3 | 719 |
-| last720d | 2025-01-06 | 73 | 92 | 2 | 16 | 3 | 1106 |
+| 30d | 2026-11-28 | 2 | 3 | 1 | 0 | 0 | 9 |
+| last60d | 2026-10-29 | 2 | 6 | 1 | 0 | 0 | 12 |
+| 90d | 2026-09-29 | 4 | 14 | 2 | 0 | 2 | 51 |
+| last180d | 2026-07-01 | 8 | 39 | 2 | 2 | 3 | 90 |
+| 360d | 2026-01-02 | 64 | 91 | 2 | 16 | 3 | 719 |
+| last720d | 2025-01-07 | 73 | 92 | 2 | 16 | 3 | 1106 |
 
 ## Release assets
 
@@ -72,6 +72,15 @@ Total: **95,670** lines of code across **337** files in the top 5 languages.
 | [lazyworktree_Windows_arm64.zip](https://github.com/chmouel/lazyworktree/releases/download/v1.54.0/lazyworktree_Windows_arm64.zip) | 5.1 MiB | `native/win/arm64` |
 | [lazyworktree_Windows_x86_64.zip](https://github.com/chmouel/lazyworktree/releases/download/v1.54.0/lazyworktree_Windows_x86_64.zip) | 5.7 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **7** distros on [repology.org](https://repology.org/project/lazyworktree). **4** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `1.52.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.54.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for lazyworktree lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `lazyworktree` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -81,4 +90,4 @@ Install metadata for lazyworktree lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:28:50Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T05:57:21Z._
