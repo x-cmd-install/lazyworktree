@@ -14,15 +14,15 @@ x install lazyworktree
 
 ## Code insight
 
-Total: **95,670** lines of code across **337** files in the top 5 languages.
+Total: **96,639** lines of code across **348** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 93,121 | 4,709 | 12,504 | 326 |
+| Go | 94,087 | 4,726 | 12,555 | 337 |
 | Css | 850 | 30 | 170 | 2 |
 | Html | 577 | 0 | 9 | 2 |
 | Sh | 370 | 40 | 91 | 5 |
-| Yaml | 250 | 457 | 55 | 2 |
+| Yaml | 253 | 458 | 56 | 2 |
 
 ## Source
 
@@ -32,8 +32,8 @@ Total: **95,670** lines of code across **337** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.54.0` (2026-12-17)
-- **Last commit**: 2026-12-28
+- **Latest**: `v1.55.0` (2026-12-31)
+- **Last commit**: 2026-12-31
 - **Assets in release**: 12
 
 ## Popularity
@@ -42,35 +42,35 @@ Total: **95,670** lines of code across **337** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 73 · **Merged PRs**: 93 · **Open PRs**: 2 · **Closed issues**: 16 · **Open issues**: 3 · **Commits**: 1107
+- **Releases**: 74 · **Merged PRs**: 93 · **Open PRs**: 2 · **Closed issues**: 16 · **Open issues**: 3 · **Commits**: 1114
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 2 | 3 | 1 | 0 | 0 | 10 |
-| last60d | 2026-11-01 | 2 | 7 | 1 | 0 | 0 | 13 |
-| 90d | 2026-10-02 | 4 | 15 | 2 | 0 | 2 | 52 |
-| last180d | 2026-07-04 | 7 | 40 | 2 | 2 | 3 | 91 |
-| 360d | 2026-01-05 | 54 | 92 | 2 | 16 | 3 | 720 |
-| last720d | 2025-01-10 | 73 | 93 | 2 | 16 | 3 | 1107 |
+| 30d | 2026-12-02 | 3 | 3 | 1 | 0 | 0 | 17 |
+| last60d | 2026-11-02 | 3 | 6 | 1 | 0 | 0 | 20 |
+| 90d | 2026-10-03 | 5 | 15 | 2 | 0 | 2 | 59 |
+| last180d | 2026-07-05 | 8 | 40 | 2 | 2 | 3 | 98 |
+| 360d | 2026-01-06 | 50 | 92 | 2 | 16 | 3 | 727 |
+| last720d | 2025-01-11 | 74 | 93 | 2 | 16 | 3 | 1114 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/chmouel/lazyworktree/releases/download/v1.54.0/checksums.txt) | 1.0 KiB | `other` |
-| [lazyworktree-1.54.0-1.aarch64.rpm](https://github.com/chmouel/lazyworktree/releases/download/v1.54.0/lazyworktree-1.54.0-1.aarch64.rpm) | 5.1 MiB | `runtime/rpm/aarch64` |
-| [lazyworktree-1.54.0-1.x86_64.rpm](https://github.com/chmouel/lazyworktree/releases/download/v1.54.0/lazyworktree-1.54.0-1.x86_64.rpm) | 5.7 MiB | `runtime/rpm/x86_64` |
-| [lazyworktree_1.54.0_aarch64.apk](https://github.com/chmouel/lazyworktree/releases/download/v1.54.0/lazyworktree_1.54.0_aarch64.apk) | 5.2 MiB | `other` |
-| [lazyworktree_1.54.0_amd64.deb](https://github.com/chmouel/lazyworktree/releases/download/v1.54.0/lazyworktree_1.54.0_amd64.deb) | 5.5 MiB | `runtime/deb/amd64` |
-| [lazyworktree_1.54.0_arm64.deb](https://github.com/chmouel/lazyworktree/releases/download/v1.54.0/lazyworktree_1.54.0_arm64.deb) | 5.0 MiB | `runtime/deb/arm64` |
-| [lazyworktree_1.54.0_x86_64.apk](https://github.com/chmouel/lazyworktree/releases/download/v1.54.0/lazyworktree_1.54.0_x86_64.apk) | 5.7 MiB | `other` |
-| [lazyworktree_Darwin_all.tar.gz](https://github.com/chmouel/lazyworktree/releases/download/v1.54.0/lazyworktree_Darwin_all.tar.gz) | 10.8 MiB | `native/darwin/x64` |
-| [lazyworktree_Linux_arm64.tar.gz](https://github.com/chmouel/lazyworktree/releases/download/v1.54.0/lazyworktree_Linux_arm64.tar.gz) | 5.0 MiB | `native/linux/arm64` |
-| [lazyworktree_Linux_x86_64.tar.gz](https://github.com/chmouel/lazyworktree/releases/download/v1.54.0/lazyworktree_Linux_x86_64.tar.gz) | 5.5 MiB | `native/linux/x64` |
-| [lazyworktree_Windows_arm64.zip](https://github.com/chmouel/lazyworktree/releases/download/v1.54.0/lazyworktree_Windows_arm64.zip) | 5.1 MiB | `native/win/arm64` |
-| [lazyworktree_Windows_x86_64.zip](https://github.com/chmouel/lazyworktree/releases/download/v1.54.0/lazyworktree_Windows_x86_64.zip) | 5.7 MiB | `native/win/x64` |
+| [checksums.txt](https://github.com/chmouel/lazyworktree/releases/download/v1.55.0/checksums.txt) | 1.0 KiB | `other` |
+| [lazyworktree-1.55.0-1.aarch64.rpm](https://github.com/chmouel/lazyworktree/releases/download/v1.55.0/lazyworktree-1.55.0-1.aarch64.rpm) | 5.3 MiB | `runtime/rpm/aarch64` |
+| [lazyworktree-1.55.0-1.x86_64.rpm](https://github.com/chmouel/lazyworktree/releases/download/v1.55.0/lazyworktree-1.55.0-1.x86_64.rpm) | 5.8 MiB | `runtime/rpm/x86_64` |
+| [lazyworktree_1.55.0_aarch64.apk](https://github.com/chmouel/lazyworktree/releases/download/v1.55.0/lazyworktree_1.55.0_aarch64.apk) | 5.3 MiB | `other` |
+| [lazyworktree_1.55.0_amd64.deb](https://github.com/chmouel/lazyworktree/releases/download/v1.55.0/lazyworktree_1.55.0_amd64.deb) | 5.7 MiB | `runtime/deb/amd64` |
+| [lazyworktree_1.55.0_arm64.deb](https://github.com/chmouel/lazyworktree/releases/download/v1.55.0/lazyworktree_1.55.0_arm64.deb) | 5.1 MiB | `runtime/deb/arm64` |
+| [lazyworktree_1.55.0_x86_64.apk](https://github.com/chmouel/lazyworktree/releases/download/v1.55.0/lazyworktree_1.55.0_x86_64.apk) | 5.9 MiB | `other` |
+| [lazyworktree_Darwin_all.tar.gz](https://github.com/chmouel/lazyworktree/releases/download/v1.55.0/lazyworktree_Darwin_all.tar.gz) | 11.1 MiB | `native/darwin/x64` |
+| [lazyworktree_Linux_arm64.tar.gz](https://github.com/chmouel/lazyworktree/releases/download/v1.55.0/lazyworktree_Linux_arm64.tar.gz) | 5.1 MiB | `native/linux/arm64` |
+| [lazyworktree_Linux_x86_64.tar.gz](https://github.com/chmouel/lazyworktree/releases/download/v1.55.0/lazyworktree_Linux_x86_64.tar.gz) | 5.7 MiB | `native/linux/x64` |
+| [lazyworktree_Windows_arm64.zip](https://github.com/chmouel/lazyworktree/releases/download/v1.55.0/lazyworktree_Windows_arm64.zip) | 5.2 MiB | `native/win/arm64` |
+| [lazyworktree_Windows_x86_64.zip](https://github.com/chmouel/lazyworktree/releases/download/v1.55.0/lazyworktree_Windows_x86_64.zip) | 5.8 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -81,4 +81,4 @@ Install metadata for lazyworktree lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:07:54Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:31:10Z._
